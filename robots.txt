@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Draft site. At launch remove the line above and add: Sitemap: https://ewshippingbd.com/sitemap.xml
